@@ -42,7 +42,7 @@ AI assistant? Read `node_modules/tryagentkey/AGENTKEY_GUIDE.md`.
 
 | | Free Local | AgentKey Cloud |
 |---|---|---|
-| Price | Free forever | $475 Founding Builder Pack ([details](https://agentkey.waiwiser.com/builders)) |
+| Price | Free forever | $475 Founding Builder Pack ([details](https://agentkey.one/builders)) |
 | Users | You (single user) | Many users and teams |
 | Logins | Locked on your computer | End-to-end encrypted, synced |
 | Approvals | Local Approve page | Phone, with Face ID |
