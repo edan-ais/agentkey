@@ -52,7 +52,7 @@ The free local mode is the whole SDK, not a trial. It works offline with no acco
 
 | | Free Local | AgentKey Cloud (paid) |
 |---|---|---|
-| Price | Free | See [agentkey.waiwiser.com/builders](https://agentkey.waiwiser.com/builders) |
+| Price | Free | See [agentkey.one/builders](https://agentkey.one/builders) |
 | Users | You, on one machine | Many users and teams |
 | Logins stored | On your computer | End-to-end encrypted, synced across devices |
 | Approvals | Local approve page | Phone approval |
@@ -81,7 +81,7 @@ Cloud is for sync, multiple users and phone approval. It is not needed to use th
 
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=AgentKey&config=%7B%22url%22%3A%22https%3A%2F%2Fagentkey.waiwiser.com%2Fapi%2Fagent-connectors%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
 
-- [Privacy policy](https://agentkey.waiwiser.com/privacy)
+- [Privacy policy](https://agentkey.one/privacy)
 - Support: [agentkey@waiwiser.com](mailto:agentkey@waiwiser.com)
 
 - [Troubleshooting and FAQ](docs/TROUBLESHOOTING.md)
